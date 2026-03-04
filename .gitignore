@@ -1,0 +1,12 @@
+.Xil/
+*.jou
+*.log
+*.str
+*.wdb
+*.sim/
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+Peripheral_BPI_Project.xpr
+*.v
